@@ -16,7 +16,7 @@
       <span class="item"><kbd>{key}</kbd><span>{label}</span></span>
     {/each}
   </div>
-  <span class="privacy"><span class="dot"></span> Local prototype</span>
+  <span class="privacy"><span class="dot"></span> Runs in your browser</span>
 </footer>
 
 <style>

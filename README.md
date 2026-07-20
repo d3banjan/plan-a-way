@@ -2,7 +2,7 @@
 
 Talk (or type) to plan your day. You tell a large language model — using **your own API key** — how to rearrange your schedule in plain language ("move my meeting with Dean after lunch", "block 2–3pm for deep work", "add 15-minute travel buffers around anything not at home"), and it proposes calendar changes you review before anything is applied.
 
-**Live demo:** _(added after first deploy)_
+**Live demo: https://d3banjan.github.io/plan-a-way/** — loads with no key; the recorded demo and example prompts run offline.
 
 It runs entirely in your browser. There is no backend and no server.
 
