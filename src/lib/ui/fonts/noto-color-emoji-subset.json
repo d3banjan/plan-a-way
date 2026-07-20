@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "family": "Planner Emoji Subset",
+  "upstream": "https://github.com/googlefonts/noto-emoji",
+  "license": "SIL Open Font License 1.1",
+  "copyright": "Copyright 2013–2017 Google Inc. and Noto Emoji contributors",
+  "source": {
+    "distribution": "Ubuntu package fonts-noto-color-emoji 2.047-0ubuntu0.24.04.1",
+    "path": "/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf",
+    "bytes": 10788068,
+    "sha256": "93cdc4ee9aa40e2afceecc63da0ca05ec7aab4bec991ece51a6b52389f48a477"
+  },
+  "generator": {
+    "tool": "fonttools subset",
+    "version": "4.63.0",
+    "sourceFiles": [
+      "src/App.svelte",
+      "src/lib/app/controller.ts",
+      "src/lib/app/modelCatalogController.ts",
+      "src/lib/buildInfo.ts",
+      "src/lib/calendar/date.ts",
+      "src/lib/evals/cost.ts",
+      "src/lib/evals/goldenCases.ts",
+      "src/lib/evals/harness.ts",
+      "src/lib/evals/io.ts",
+      "src/lib/evals/opEquality.ts",
+      "src/lib/evals/provenance.ts",
+      "src/lib/evals/resultsIo.ts",
+      "src/lib/evals/store.ts",
+      "src/lib/evals/types.ts",
+      "src/lib/evals/validate.ts",
+      "src/lib/export/ics.ts",
+      "src/lib/llm/models/policy.ts",
+      "src/lib/llm/models/types.ts",
+      "src/lib/llm/planTurn.ts",
+      "src/lib/llm/prompt.ts",
+      "src/lib/llm/providers/anthropic.ts",
+      "src/lib/llm/providers/discovery.ts",
+      "src/lib/llm/providers/gemini.ts",
+      "src/lib/llm/providers/index.ts",
+      "src/lib/llm/providers/openai.ts",
+      "src/lib/llm/schema.ts",
+      "src/lib/llm/types.ts",
+      "src/lib/sandbox/applyOps.ts",
+      "src/lib/sandbox/resolve.ts",
+      "src/lib/sandbox/store.ts",
+      "src/lib/sandbox/types.ts",
+      "src/lib/sandbox/validate.ts",
+      "src/lib/seed/demoSeed.ts",
+      "src/lib/seed/recordedDemo.ts",
+      "src/lib/storage/idb.ts",
+      "src/lib/storage/keys.ts",
+      "src/lib/storage/prefs.ts",
+      "src/lib/ui/AppShell.svelte",
+      "src/lib/ui/CalendarNavigator.svelte",
+      "src/lib/ui/CalendarView.svelte",
+      "src/lib/ui/ChatPane.svelte",
+      "src/lib/ui/ConfirmDialog.svelte",
+      "src/lib/ui/EvalsPane.svelte",
+      "src/lib/ui/EventCard.svelte",
+      "src/lib/ui/ModelSelect.svelte",
+      "src/lib/ui/PrototypeChat.svelte",
+      "src/lib/ui/PrototypeConfirm.svelte",
+      "src/lib/ui/SettingsPane.svelte",
+      "src/lib/ui/ShortcutLegend.svelte",
+      "src/lib/ui/ThemeToggle.svelte",
+      "src/lib/ui/layout.ts",
+      "src/lib/ui/shortcuts.ts",
+      "src/lib/ui/theme.ts",
+      "src/lib/voice/stt.ts",
+      "src/lib/voice/tts.ts",
+      "src/main.ts",
+      "src/vite-env.d.ts"
+    ],
+    "options": [
+      "--flavor=woff2",
+      "--layout-features=*",
+      "--canonical-order",
+      "--no-recalc-timestamp"
+    ]
+  },
+  "glyphs": [
+    "↗",
+    "☕",
+    "⚠",
+    "🍝",
+    "💬",
+    "📝",
+    "🗒️",
+    "🤝",
+    "🧸",
+    "🧺"
+  ],
+  "codepoints": {
+    "↗": [
+      "U+2197"
+    ],
+    "☕": [
+      "U+2615"
+    ],
+    "⚠": [
+      "U+26A0"
+    ],
+    "🍝": [
+      "U+1F35D"
+    ],
+    "💬": [
+      "U+1F4AC"
+    ],
+    "📝": [
+      "U+1F4DD"
+    ],
+    "🗒️": [
+      "U+1F5D2",
+      "U+FE0F"
+    ],
+    "🤝": [
+      "U+1F91D"
+    ],
+    "🧸": [
+      "U+1F9F8"
+    ],
+    "🧺": [
+      "U+1F9FA"
+    ]
+  },
+  "output": {
+    "file": "noto-color-emoji-subset.woff2",
+    "bytes": 20320,
+    "sha256": "a23a9b8fba466bc28f25b6f64e1d01b0a677b8ad8e352519e4279480be6980a3"
+  }
+}

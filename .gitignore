@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.svelte-kit/
+*.local
+*.log
+
+# Internal build/agent scaffolding — not part of the published product.
+.superpowers/
+docs/
+.agents/
+.codex/
